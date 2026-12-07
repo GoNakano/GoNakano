@@ -2,7 +2,7 @@
 
 🌐 **Portfolio:** [gonakano.com](https://gonakano.com)
 
-立命館大学 情報理工学部 実世界情報コースのB4です。足の動きで画面を操作する方法を研究しています。制作では、身体で操縦するVRグライダー「SKY HIGH!!!」をチームで開発しました。
+立命館大学 情報理工学部 実世界情報コースの4年生で、2027年4月に大学院へ進学し、2029年3月に修了する予定です。RM2C研究室で、足の動きで画面を操作する方法を研究しています。制作では、身体で操縦するVRグライダー「SKY HIGH!!!」をチームで開発しました。アルバイト先の塾では、入退室記録を確認するDiscord Botを運用しています。
 
 ## 制作・開発経験
 
@@ -12,23 +12,43 @@
 
 メインゲームシーンでは、仕様を検討し、生成AIに指示してC#コードを書かせました。そのコードをUnityに組み込んで他のメンバーの機能と統合し、Meta Quest 3と姿勢入力装置をつないだ実機で動作を確かめています。不具合が出たときは、原因がUnity・センサー・通信のどこにあるかを切り分けました。
 
-- チームの発表が、ヒューマンインタフェースシンポジウム2026で優秀プレゼンテーション賞（審査員による選考）を受賞（[受賞者一覧](https://jp.his.gr.jp/symposium/award2026/)）
-- 国際会議 ACM VRST 2026でデモ展示（デモ論文の共著者、[論文](https://doi.org/10.1145/3822517.3849972)）
-- 学内の2つの展示（いばらき×立命館DAY2026、RITSUMEIKAN GLOBAL WEEK 2026）で、合わせて100人以上が体験
-- NHK Eテレ「どえらい大学。」で紹介予定（2026年12月12日・土 20:30〜21:00）
+- チームの発表が、ヒューマンインタフェースシンポジウム2026で優秀プレゼンテーション賞（審査員による選考）を受賞しました（[受賞者一覧](https://jp.his.gr.jp/symposium/award2026/)）。
+- 国際会議 ACM VRST 2026でデモ展示しました（デモ論文の共著者、[論文](https://doi.org/10.1145/3822517.3849972)）。
+- 学内の2つの展示（いばらき×立命館DAY2026、RITSUMEIKAN GLOBAL WEEK 2026）で、合わせて100人以上が体験しました。
+- NHK Eテレ「どえらい大学。」で紹介される予定です（2026年12月12日・土 20:30〜21:00）。
 - チームの作品紹介ページ（仕組み・論文・受賞）：[gonakano.github.io/vr-glider-project-summary/](https://gonakano.github.io/vr-glider-project-summary/)
 - ポートフォリオの紹介ページ（中野の担当）：[gonakano.com/projects/vr-glider/](https://gonakano.com/projects/vr-glider/)
 
-研究室のPrivateプロジェクトのため、ソースコードは公開していません。
+ソースコードは研究室で管理しており、公開していません。
+
+### [塾の入退室記録を確認するDiscord Bot](https://github.com/GoNakano/takeda-log-discord-bot)
+
+アルバイト先の塾で使われている、入退室記録を確認するDiscord Botです。Discordで生徒名を入力し、候補から生徒を選ぶと、直近1週間の入退室時刻と滞在時間が表示されます。2026年7月から稼働しており、12月時点で塾の講師全員が使っています（合わせて1日10回以上）。
+
+必要な機能は私が決めました。管理画面からCSVを取得する方式への作り直し、更新が止まったときの通知、操作できる場所の制限（指定したDiscordサーバーと管理者本人だけ）も、私が決めた方針です。設計とコードはClaude Code・Codexが担当しました。私はOracle Cloudの無料枠でサーバーを用意し、日々の運用と不具合の切り分けをしています。
+
+- 仕組み：管理画面からのCSV出力は、決めた時間帯に10分ごと、Playwrightで自動的に実行されます。取得したCSVは、形式を確かめてから差し替えられます。
+- ポートフォリオの紹介ページ：[gonakano.com/projects/takeda-log-bot/](https://gonakano.com/projects/takeda-log-bot/)
 
 ### [前方衝突警告・海外インターン](https://github.com/GoNakano/sasken-fcw-internship-summary)
 
-Sasken Technologies（インド・ベンガルール）のインターンで、前方の車両を検出して警告を出すシステムをTI TDA4VM評価ボードで動かすチーム開発に参加しました。SDKのセットアップ、機能の統合、評価ボードでの実行と動作確認を担当しました。統合のコード編集はClaude Code・Codexに任せ、ビルドと実機での確認を自分で行いました。
+Sasken Technologies（インド・ベンガルール）のインターンで、前方の車両を検出して警告を出すシステムをTI TDA4VM評価ボードで動かすチーム開発に参加しました。担当は、ボード用の開発環境（SDK）の準備、機能の統合、評価ボードでの実行と動作確認です。統合のコード編集はClaude Code・Codexに任せ、ビルドと実機での動作を自分で確かめました。
 
 ## AIを使った開発の進め方
 
-Claude CodeやCodexを日常的に使っています。コードの多くはAIに書かせ、自分は何を作るかを決め、要件どおりに動くかを実際に確かめ、不具合の原因を切り分けています。AIが書いたコードを自分で説明できるように、読み直しと基礎の学習を続けています。
+複数のAIを役割ごとに使い分けています。コードの多くはAIが書きます。私は何を作るかを決め、意図どおりに動くかを確かめ、不具合の原因を切り分けています。
 
-## 使った技術・開発ツール
+- **Claude Code**：調べもの、設計案づくり、コードの実装と点検を任せています。
+- **Codex**：主に点検役です。動作だけでは判断しにくい変更や資料どうしの食い違いを点検してもらい、重要な判断では別の意見も聞きます。
+- **Antigravity（Gemini）**：GoogleのAIエージェントのアプリです。公開情報の下調べや、文章の下書きと見直しを頼んでいます。
+- **T3 Code・Obsidian**：T3 CodeでAIとの会話を話題ごとにまとめ、Obsidianに決めたことと次にすることを記録しています。
 
-Unity、Meta Quest 3、ESP32、TI TDA4VM、Python、C、Git / GitHub、SourceTree、Claude Code、Codex。HTML / CSS / JavaScriptは学習中です。
+AIの報告だけでは完了にしません。変更箇所と変更後のファイルを確認し、必要に応じてテストを実行して、実機でも動作を確かめます。詳しくは[プロフィール](https://gonakano.com/about/#ai)に書いています。
+
+## 使った技術と学習中の技術
+
+- **VRと機器**：Unity / Meta Quest 3 / ESP32 / TI TDA4VM
+- **サーバーと運用**：Oracle Cloud / Linux / systemd / Playwright / Discord Bot（塾のBotの運用で使用、構築はAIが担当）
+- **チーム開発**：Git / GitHub / SourceTree
+- **言語**：Python（AtCoderで使用） / HTML / CSS / JavaScript（学習中）
+- **AIと記録の道具**：Claude Code / Codex / Antigravity（Gemini） / T3 Code / Obsidian
