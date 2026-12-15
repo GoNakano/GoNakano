@@ -12,10 +12,10 @@
 
 メインゲームシーンでは、仕様を検討し、生成AIに指示してC#コードを書かせました。そのコードをUnityに組み込んで他のメンバーの機能と統合し、Meta Quest 3と姿勢入力装置をつないだ実機で動作を確かめています。不具合が出たときは、原因がUnity・センサー・通信のどこにあるかを切り分けました。メンバーの変更はGitで統合し、SourceTreeの使い方をチームに共有しました。
 
-- チームの発表が、ヒューマンインタフェースシンポジウム2026で優秀プレゼンテーション賞（審査員による選考）を受賞しました（[受賞者一覧](https://jp.his.gr.jp/symposium/award2026/)）。
-- 国際会議ACM VRST 2026でデモを展示しました。私はデモ論文の共著者です（[論文](https://doi.org/10.1145/3822517.3849972)）。
-- 学内の2つの展示（いばらき×立命館DAY2026、RITSUMEIKAN GLOBAL WEEK 2026）で、合わせて100人以上が体験しました。
-- NHK Eテレ「どえらい大学。」の立命館大学の回（2026年12月12日放送）で紹介されました（2分55秒から。[番組ページ](https://www.web.nhk/tv/pl/series-tep-3644RQWL51/ep/GTKEUBZD5G)）。
+- チームの発表が、ヒューマンインタフェースシンポジウム2026で、審査員の選考により優秀プレゼンテーション賞を受賞しました。[受賞者一覧](https://jp.his.gr.jp/symposium/award2026/)に載っています。
+- 国際会議ACM VRST 2026でデモを展示しました。私は[デモ論文](https://doi.org/10.1145/3822517.3849972)の共著者です。
+- いばらき×立命館DAY2026とRITSUMEIKAN GLOBAL WEEK 2026の2つの学内展示で、合わせて100人以上が体験しました。
+- 2026年12月12日に放送されたNHK Eテレ「どえらい大学。」の立命館大学の回で、2分55秒から紹介されました。番組の情報は[NHKの番組ページ](https://www.web.nhk/tv/pl/series-tep-3644RQWL51/ep/GTKEUBZD5G)にあります。
 - [チームの作品紹介ページ](https://gonakano.github.io/vr-glider-project-summary/)（仕組み・論文・受賞）
 - [ポートフォリオの紹介ページ](https://gonakano.com/projects/vr-glider/)（私の担当）
 
@@ -32,23 +32,30 @@
 
 ### [前方衝突警告・海外インターン](https://github.com/GoNakano/sasken-fcw-internship-summary)
 
-Sasken Technologies（インド・ベンガルール）のインターンで、前方の車両を検出して警告を出すシステムをTI TDA4VM評価ボードで動かすチーム開発に参加しました。担当は、ボード用の開発環境（SDK）の準備、機能の統合、評価ボードでの実行と動作確認です。統合のコード編集はClaude Code・Codexに任せ、ビルドと実機での動作を自分で確かめました。
+インド・ベンガルールのSasken Technologiesでのインターンで、前方の車両を検出して警告を出すシステムをTI TDA4VM評価ボードで動かすチーム開発に参加しました。担当は、ボード用の開発環境であるSDKの準備、機能の統合、評価ボードでの実行と動作確認です。統合のコード編集はClaude Code・Codexに任せ、ビルドと実機での動作を自分で確かめました。
 
 ## AIを使った開発の進め方
 
 複数のAIを役割ごとに使い分けています。コードの多くはAIが書きます。私の役割は、何を作るかを決め、意図どおりに動くかを確かめ、不具合の原因を切り分けることです。
 
-- **Claude Code**：調べもの、設計案づくり、コードの実装と点検を任せています。
-- **Codex**：主に点検役です。動作だけでは判断しにくい変更や資料どうしの食い違いを点検してもらい、重要な判断では別の意見も聞きます。
-- **Antigravity（Gemini）**：GoogleのAIエージェントのアプリです。公開情報の下調べや、文章の下書きと見直しを頼んでいます。
+- **Claude Code**：いちばん多く使うAIです。設計案づくり、コードの実装、作業のまとめと確認を任せています。
+- **Antigravity（Gemini）**：GoogleのAIエージェントのアプリです。主に点検役で、Claude Codeが書いたものを点検してもらい、重要な判断では別の意見も聞きます。公開情報の下調べや論文の読み込みも頼んでいます。
 - **T3 Code・Obsidian**：T3 CodeでAIとの会話を話題ごとにまとめ、Obsidianに決めたことと次にすることを記録しています。
 
 AIの報告だけでは完了にしません。変更箇所と変更後のファイルを確認し、必要に応じてテストを実行して、実機でも動作を確かめます。詳しくは[プロフィール](https://gonakano.com/about/#ai)に書いています。
 
 ## 使った技術と学習中の技術
 
-- **VRと機器**：Unity / Meta Quest 3 / ESP32 / TI TDA4VM
-- **サーバーと運用**：Oracle Cloud / Linux / systemd / Playwright / Discord Bot（塾のBotの運用で使用、構築はAIが担当）
+自分でもコードを読み書きできるよう、Webとアルゴリズムの基礎も学んでいます。
+
+- **VRと機器**：Unity / Meta Quest 3 / ESP32 / IMU / TI TDA4VM
+  - TI TDA4VMはインドのインターンで、それ以外はVRグライダーのチーム開発で使いました。C#は、これから基礎を学ぶ段階です。
+- **サーバーと運用**：Oracle Cloud / Linux / systemd / Playwright / Discord Bot
+  - 塾のBotを運用するなかで使っています。構築はAIが担当しました。
 - **チーム開発**：Git / GitHub / SourceTree
-- **言語**：Python（AtCoderで使用） / HTML / CSS / JavaScript（学習中）
-- **AIと記録の道具**：Claude Code / Codex / Antigravity（Gemini） / T3 Code / Obsidian
+- **Web**：React / TypeScript / Hono
+  - 書籍に沿って家計簿アプリを作るときに使い、一部はAIの助けを借りながら公開までを経験しました。HTTPなどWebの仕組みは、2冊目の本で学んでいます。
+- **言語**：Python / HTML / CSS / JavaScript
+  - Pythonは、2026年10月ごろから『競技プログラミングの鉄則』とAtCoderでアルゴリズムを勉強するときに使っています。HTML・CSS・JavaScriptも書籍で学んでいるところです。
+- **AIと記録の道具**：Claude Code / Antigravity（Gemini） / T3 Code / Obsidian
+  - これまでの制作では、Codexも使いました。
