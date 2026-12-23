@@ -15,7 +15,7 @@
 - チームの発表が、ヒューマンインタフェースシンポジウム2026で、審査員の選考により優秀プレゼンテーション賞を受賞しました。[受賞者一覧](https://jp.his.gr.jp/symposium/award2026/)に載っています。
 - 国際会議ACM VRST 2026でデモを展示しました。私は[デモ論文](https://doi.org/10.1145/3822517.3849972)の共著者です。
 - いばらき×立命館DAY2026とRITSUMEIKAN GLOBAL WEEK 2026の2つの学内展示で、合わせて100人以上が体験しました。
-- 2026年12月12日に放送されたNHK Eテレ「どえらい大学。」の立命館大学の回で、2分55秒から紹介されました。番組の情報は[NHKの番組ページ](https://www.web.nhk/tv/pl/series-tep-3644RQWL51/ep/GTKEUBZD5G)にあります。
+- 2026年12月12日に放送されたNHK Eテレ「どえらい大学。」の立命館大学の回で紹介されました。番組の情報は[NHKの番組ページ](https://www.web.nhk/tv/pl/series-tep-3644RQWL51/ep/GTKEUBZD5G)にあります。
 - 仕組みと論文、受賞は[チームの作品紹介ページ](https://gonakano.github.io/vr-glider-project-summary/)に、私の担当は[ポートフォリオの紹介ページ](https://gonakano.com/projects/vr-glider/)にまとめています。
 
 ソースコードは研究室で管理しており、公開していません。
