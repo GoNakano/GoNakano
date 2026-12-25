@@ -31,7 +31,7 @@ SKY HIGH!!!のソースコードは研究室で管理しており、公開して
 
 | 分野 | 技術 | 使ったところ |
 |---|---|---|
-| VRと機器 | Unity、Meta Quest 3、ESP32、IMU、TI TDA4VM | VRグライダーの開発とインターン。C#は、これから基礎を学びます |
+| VRと機器 | Unity、Meta Quest 3、ESP32、IMU、TI TDA4VM | VRグライダーの開発とインターン |
 | サーバーと運用 | Oracle Cloud、Linux、systemd、Playwright、Discord Bot | 塾のBot。サーバーの用意と運用は自分、設定と導入の手順づくりはAIが担当 |
 | チーム開発 | Git、GitHub、SourceTree | メンバーの変更の統合。使い方もチームに共有 |
 | Web | React、TypeScript、Hono | 書籍に沿って家計簿アプリを作り、公開まで経験。一部はAIの助けを借りました |
