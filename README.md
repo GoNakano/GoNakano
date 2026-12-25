@@ -6,13 +6,30 @@
 
 ## 作ったもの
 
-| | 内容 | 自分の担当 |
-|---|---|---|
-| **[SKY HIGH!!!](https://gonakano.com/projects/vr-glider/)**<br>研究室のチーム開発 | うつ伏せで乗り、身体を傾けて飛ぶVRグライダー。国際会議ACM VRST 2026で展示し、国内の学会でチームの発表が優秀プレゼンテーション賞を受賞 | ゲームの進行・記録・結果表示の組み込み、Gitでの統合、実機試験 |
-| **[塾の入退室記録Bot](https://github.com/GoNakano/takeda-log-discord-bot)**<br>個人・運用中 | 生徒の名前を入れると、直近1週間の入退室時刻と滞在時間が出るDiscord Bot。2026年7月末から塾で動き、講師全員が使用 | 必要な機能と方針の決定、サーバーの用意と運用、不具合の切り分け |
-| **[前方衝突警告](https://github.com/GoNakano/sasken-fcw-internship-summary)**<br>インドでのインターン | 前の車に近づくと警告を出すシステム。学生5人で、車載向けの評価ボードで動かした | リーダー、開発環境の準備、Gitでの統合、評価ボードでの動作確認 |
+### [SKY HIGH!!!](https://gonakano.com/projects/vr-glider/)
 
-SKY HIGH!!!のソースコードは研究室で管理しており、公開していません。仕組みと論文は[チームの作品紹介ページ](https://gonakano.github.io/vr-glider-project-summary/)にあります。
+**身体を傾けて飛ぶVRグライダー**
+
+研究室のチームで開発したVR作品です。国際会議ACM VRST 2026でデモを展示し、国内の学会ではチームの発表が優秀プレゼンテーション賞を受賞しました。
+
+- 担当：ゲームの進行・記録・結果表示の組み込み、Gitでの統合、実機試験
+- ソースコードは研究室で管理しており、公開していません。仕組みと論文は[チームの作品紹介ページ](https://gonakano.github.io/vr-glider-project-summary/)にあります。
+
+### [塾の入退室記録Bot](https://github.com/GoNakano/takeda-log-discord-bot)
+
+**塾の講師全員が使うDiscord Bot**
+
+生徒の名前を入れると、直近1週間の入退室時刻と滞在時間が表示されます。個人での取り組みで、2026年7月末から塾で動いています。
+
+- 担当：必要な機能と方針の決定、サーバーの用意と運用、不具合の切り分け
+
+### [前方衝突警告](https://github.com/GoNakano/sasken-fcw-internship-summary)
+
+**インドのインターンでのチーム開発**
+
+前の車に近づくと警告を出すシステムを、学生5人で車載向けの評価ボードの上で動かしました。
+
+- 担当：リーダー、開発環境の準備、Gitでの統合、評価ボードでの動作確認
 
 ## 研究
 
@@ -30,20 +47,19 @@ SKY HIGH!!!のソースコードは研究室で管理しており、公開して
 ## 使ってきた技術
 
 <table>
-<tr><th>分野</th><th>技術</th><th>使ったところ</th></tr>
+<tr><th>分野と用途</th><th>技術</th></tr>
 <tr>
-<td>VRと機器</td>
+<td><b>VRと機器</b><br>VRグライダーの開発とインターン</td>
 <td nowrap>
 <img src="assets/icons/unity.svg" width="16" height="16" align="absmiddle" alt=""> Unity<br>
-<img src="assets/icons/meta-quest-3.svg" width="16" height="16" align="absmiddle" alt=""> Meta Quest 3<br>
+<img src="assets/icons/meta-quest-3.svg" width="16" height="16" align="absmiddle" alt=""> Meta Quest 3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
 <img src="assets/icons/esp32.svg" width="16" height="16" align="absmiddle" alt=""> ESP32<br>
 <img src="assets/icons/imu.svg" width="16" height="16" align="absmiddle" alt=""> IMU<br>
 <img src="assets/icons/ti-tda4vm.svg" width="16" height="16" align="absmiddle" alt=""> TI TDA4VM
 </td>
-<td>VRグライダーの開発とインターン</td>
 </tr>
 <tr>
-<td>サーバーと運用</td>
+<td><b>サーバーと運用</b><br>塾のBot。サーバーの用意と運用は自分、設定と導入の手順づくりはAIが担当</td>
 <td nowrap>
 <img src="assets/icons/oracle-cloud.svg" width="16" height="16" align="absmiddle" alt=""> Oracle Cloud<br>
 <img src="assets/icons/linux.svg" width="16" height="16" align="absmiddle" alt=""> Linux<br>
@@ -51,34 +67,30 @@ SKY HIGH!!!のソースコードは研究室で管理しており、公開して
 <img src="assets/icons/playwright.svg" width="16" height="16" align="absmiddle" alt=""> Playwright<br>
 <img src="assets/icons/discord-bot.svg" width="16" height="16" align="absmiddle" alt=""> Discord Bot
 </td>
-<td>塾のBot。サーバーの用意と運用は自分、設定と導入の手順づくりはAIが担当</td>
 </tr>
 <tr>
-<td>チーム開発</td>
+<td><b>チーム開発</b><br>メンバーの変更の統合。使い方もチームに共有</td>
 <td nowrap>
 <img src="assets/icons/git.svg" width="16" height="16" align="absmiddle" alt=""> Git<br>
 <img src="assets/icons/github.svg" width="16" height="16" align="absmiddle" alt=""> GitHub<br>
 <img src="assets/icons/sourcetree.svg" width="16" height="16" align="absmiddle" alt=""> SourceTree
 </td>
-<td>メンバーの変更の統合。使い方もチームに共有</td>
 </tr>
 <tr>
-<td>Web</td>
+<td><b>Web</b><br>書籍に沿って家計簿アプリを作り、公開まで経験。一部はAIの助けを借りました</td>
 <td nowrap>
 <img src="assets/icons/react.svg" width="16" height="16" align="absmiddle" alt=""> React<br>
 <img src="assets/icons/typescript.svg" width="16" height="16" align="absmiddle" alt=""> TypeScript<br>
 <img src="assets/icons/hono.svg" width="16" height="16" align="absmiddle" alt=""> Hono
 </td>
-<td>書籍に沿って家計簿アプリを作り、公開まで経験。一部はAIの助けを借りました</td>
 </tr>
 <tr>
-<td>言語</td>
+<td><b>言語</b><br>PythonはAtCoderでアルゴリズムを学ぶときに使用。ほかは書籍で学習中</td>
 <td nowrap>
 <img src="assets/icons/python.svg" width="16" height="16" align="absmiddle" alt=""> Python<br>
 <img src="assets/icons/html.svg" width="16" height="16" align="absmiddle" alt=""> HTML<br>
 <img src="assets/icons/css.svg" width="16" height="16" align="absmiddle" alt=""> CSS<br>
 <img src="assets/icons/javascript.svg" width="16" height="16" align="absmiddle" alt=""> JavaScript
 </td>
-<td>PythonはAtCoderでアルゴリズムを学ぶときに使用。ほかは書籍で学習中</td>
 </tr>
 </table>
