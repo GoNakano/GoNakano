@@ -34,50 +34,50 @@ SKY HIGH!!!のソースコードは研究室で管理しており、公開して
 <tr>
 <td>VRと機器</td>
 <td nowrap>
-<img src="assets/icons/unity.svg" width="16" height="16" alt=""> Unity<br>
-<img src="assets/icons/meta-quest-3.svg" width="16" height="16" alt=""> Meta Quest 3<br>
-<img src="assets/icons/esp32.svg" width="16" height="16" alt=""> ESP32<br>
-<img src="assets/icons/imu.svg" width="16" height="16" alt=""> IMU<br>
-<img src="assets/icons/ti-tda4vm.svg" width="16" height="16" alt=""> TI TDA4VM
+<img src="assets/icons/unity.svg" width="16" height="16" align="absmiddle" alt=""> Unity<br>
+<img src="assets/icons/meta-quest-3.svg" width="16" height="16" align="absmiddle" alt=""> Meta Quest 3<br>
+<img src="assets/icons/esp32.svg" width="16" height="16" align="absmiddle" alt=""> ESP32<br>
+<img src="assets/icons/imu.svg" width="16" height="16" align="absmiddle" alt=""> IMU<br>
+<img src="assets/icons/ti-tda4vm.svg" width="16" height="16" align="absmiddle" alt=""> TI TDA4VM
 </td>
 <td>VRグライダーの開発とインターン</td>
 </tr>
 <tr>
 <td>サーバーと運用</td>
 <td nowrap>
-<img src="assets/icons/oracle-cloud.svg" width="16" height="16" alt=""> Oracle Cloud<br>
-<img src="assets/icons/linux.svg" width="16" height="16" alt=""> Linux<br>
-<img src="assets/icons/systemd.svg" width="16" height="16" alt=""> systemd<br>
-<img src="assets/icons/playwright.svg" width="16" height="16" alt=""> Playwright<br>
-<img src="assets/icons/discord-bot.svg" width="16" height="16" alt=""> Discord Bot
+<img src="assets/icons/oracle-cloud.svg" width="16" height="16" align="absmiddle" alt=""> Oracle Cloud<br>
+<img src="assets/icons/linux.svg" width="16" height="16" align="absmiddle" alt=""> Linux<br>
+<img src="assets/icons/systemd.svg" width="16" height="16" align="absmiddle" alt=""> systemd<br>
+<img src="assets/icons/playwright.svg" width="16" height="16" align="absmiddle" alt=""> Playwright<br>
+<img src="assets/icons/discord-bot.svg" width="16" height="16" align="absmiddle" alt=""> Discord Bot
 </td>
 <td>塾のBot。サーバーの用意と運用は自分、設定と導入の手順づくりはAIが担当</td>
 </tr>
 <tr>
 <td>チーム開発</td>
 <td nowrap>
-<img src="assets/icons/git.svg" width="16" height="16" alt=""> Git<br>
-<img src="assets/icons/github.svg" width="16" height="16" alt=""> GitHub<br>
-<img src="assets/icons/sourcetree.svg" width="16" height="16" alt=""> SourceTree
+<img src="assets/icons/git.svg" width="16" height="16" align="absmiddle" alt=""> Git<br>
+<img src="assets/icons/github.svg" width="16" height="16" align="absmiddle" alt=""> GitHub<br>
+<img src="assets/icons/sourcetree.svg" width="16" height="16" align="absmiddle" alt=""> SourceTree
 </td>
 <td>メンバーの変更の統合。使い方もチームに共有</td>
 </tr>
 <tr>
 <td>Web</td>
 <td nowrap>
-<img src="assets/icons/react.svg" width="16" height="16" alt=""> React<br>
-<img src="assets/icons/typescript.svg" width="16" height="16" alt=""> TypeScript<br>
-<img src="assets/icons/hono.svg" width="16" height="16" alt=""> Hono
+<img src="assets/icons/react.svg" width="16" height="16" align="absmiddle" alt=""> React<br>
+<img src="assets/icons/typescript.svg" width="16" height="16" align="absmiddle" alt=""> TypeScript<br>
+<img src="assets/icons/hono.svg" width="16" height="16" align="absmiddle" alt=""> Hono
 </td>
 <td>書籍に沿って家計簿アプリを作り、公開まで経験。一部はAIの助けを借りました</td>
 </tr>
 <tr>
 <td>言語</td>
 <td nowrap>
-<img src="assets/icons/python.svg" width="16" height="16" alt=""> Python<br>
-<img src="assets/icons/html.svg" width="16" height="16" alt=""> HTML<br>
-<img src="assets/icons/css.svg" width="16" height="16" alt=""> CSS<br>
-<img src="assets/icons/javascript.svg" width="16" height="16" alt=""> JavaScript
+<img src="assets/icons/python.svg" width="16" height="16" align="absmiddle" alt=""> Python<br>
+<img src="assets/icons/html.svg" width="16" height="16" align="absmiddle" alt=""> HTML<br>
+<img src="assets/icons/css.svg" width="16" height="16" align="absmiddle" alt=""> CSS<br>
+<img src="assets/icons/javascript.svg" width="16" height="16" align="absmiddle" alt=""> JavaScript
 </td>
 <td>PythonはAtCoderでアルゴリズムを学ぶときに使用。ほかは書籍で学習中</td>
 </tr>
