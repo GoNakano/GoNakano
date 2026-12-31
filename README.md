@@ -45,7 +45,7 @@
 3. 書いたAIとは別の会社のAI（Gemini、Codex）が、欠点を探す立場で点検します。
 4. 直すところを私が決め、変更した箇所とテストの結果、実機の動きを確かめます。
 
-分担と点検のやり方は、Zennの記事「[Claude Code・Gemini・Codexを1人で使い分ける](https://zenn.dev/go_0827/articles/bde4d16a30fd5a)」に詳しく書きました。2026年12月末の記録です。続きの記事が2本あります。
+分担と点検のやり方は、Zennの記事「[結局どのAIを使えばいい？](https://zenn.dev/go_0827/articles/bde4d16a30fd5a)」に詳しく書きました。2026年12月末の記録です。続きの記事が2本あります。
 
 - [Claude Code・Gemini・CodexをT3 Codeで動かす](https://zenn.dev/go_0827/articles/e5b400f14f5207)：AIに頼むアプリを決めるまで
 - [Obsidianを複数のAIの記憶にする](https://zenn.dev/go_0827/articles/24f7a4920317c8)：決めたことを記録し、どのAIにも読ませる仕組み
