@@ -47,8 +47,8 @@
 
 分担と点検のやり方は、Zennの記事「[結局どのAIを使えばいい？](https://zenn.dev/go_0827/articles/bde4d16a30fd5a)」に詳しく書きました。2026年12月末の記録です。続きの記事が2本あります。
 
-- [Claude Code・Gemini・CodexをT3 Codeで動かす](https://zenn.dev/go_0827/articles/e5b400f14f5207)：AIに頼むアプリを決めるまで
-- [Obsidianを複数のAIの記憶にする](https://zenn.dev/go_0827/articles/24f7a4920317c8)：決めたことを記録し、どのAIにも読ませる仕組み
+- [AIはどのアプリから使えばいい？](https://zenn.dev/go_0827/articles/e5b400f14f5207)：頼むアプリを6回替えて、T3 Codeに落ち着くまで
+- [AIに毎回同じ説明をしていませんか？](https://zenn.dev/go_0827/articles/24f7a4920317c8)：決めたことをObsidianに書き、どのAIにも読ませる仕組み
 
 ## 使ってきた技術
 
